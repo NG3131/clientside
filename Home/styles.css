@@ -1,0 +1,116 @@
+.home,
+.home * {
+  box-sizing: border-box;
+}
+.home {
+  background: #171414;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.frame-1 {
+  background: #a8ff35;
+  border-radius: 10px;
+  width: 180px;
+  height: 57px;
+  position: absolute;
+  left: 622px;
+  top: 550px;
+  overflow: hidden;
+}
+.get-started {
+  color: #000000;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 553px;
+  top: 560px;
+  width: 318px;
+  height: 19px;
+}
+.let-s-create-a-website-design-today-let-s-create-a-sample-website-design-in-figma-and-export-its-corresponding-html-and-css-codes {
+  color: #fef8f8;
+  text-align: center;
+  position: absolute;
+  left: 150px;
+  top: 190px;
+  width: 1150px;
+  height: 333px;
+}
+.let-s-create-a-website-design-today-let-s-create-a-sample-website-design-in-figma-and-export-its-corresponding-html-and-css-codes-span {
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+}
+.let-s-create-a-website-design-today-let-s-create-a-sample-website-design-in-figma-and-export-its-corresponding-html-and-css-codes-span2 {
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+.let-s-create-a-website-design-today-let-s-create-a-sample-website-design-in-figma-and-export-its-corresponding-html-and-css-codes-span3 {
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+}
+.naman-gupta-university-of-maryland-fall-2025 {
+  color: #fcf9f9;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 312px;
+  top: 757px;
+  width: 816px;
+  height: 81px;
+}
+.contact {
+  color: #fffdfd;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  position: absolute;
+  left: 1128px;
+  top: 50px;
+  width: 155px;
+  height: 57px;
+}
+.about {
+  color: #fefafa;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  position: absolute;
+  left: 987px;
+  top: 50px;
+  width: 123px;
+  height: 62px;
+}
+.naman-gupta {
+  color: #fffafa;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  position: absolute;
+  left: 54px;
+  top: 38px;
+  width: 253px;
+  height: 62px;
+}
+.home2 {
+  color: #fbf7f7;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  position: absolute;
+  left: 847px;
+  top: 48px;
+  width: 123px;
+  height: 62px;
+}
